@@ -182,10 +182,10 @@ export const products: Product[] = [
     media: [
       {
         type: "image",
-        src: "/images/ai-applicant-tracking-system.jpg",
-        width: 1024,
-        height: 680,
-        alt: "AI Applicant Tracking System cover: AI processing, resume screening and analytics icons",
+        src: "/images/ai-applicant-tracking-system-cover.jpg",
+        width: 1672,
+        height: 941,
+        alt: "AI Applicant Tracking System cover: a robot screens candidates, marking them shortlisted, under review or rejected",
       },
     ],
   },
