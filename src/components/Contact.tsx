@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowUpRight, CalendarDays, Check, Copy } from "lucide-react";
+import { ArrowUpRight, CalendarDays, Check, Copy, Phone } from "lucide-react";
 import { useState } from "react";
 import { Reveal } from "./Reveal";
 import { site } from "@/content/site";
@@ -61,6 +61,13 @@ export function Contact() {
           >
             {site.email}
             <ArrowUpRight className="h-6 w-6" />
+          </a>
+          <a
+            href={site.phoneHref}
+            className="display inline-flex items-center gap-3 rounded-full bg-paper px-7 py-4 text-lg text-ink hover:bg-lime transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_0_60px_-10px_var(--color-lime)] sm:text-2xl"
+          >
+            {site.phone}
+            <Phone className="h-6 w-6" />
           </a>
           <button
             type="button"

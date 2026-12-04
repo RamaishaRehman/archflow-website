@@ -15,7 +15,10 @@ export const site = {
   tagline:
     "Archflow sells ready-made AI automations and builds custom ones for your team: AI agents and workflows connected to the tools you already run on, like CRMs, spreadsheets, GitHub, Discord, LinkedIn and Google Calendar. Every system is built with routing, duplicate handling and error recovery, so it runs unattended in production.",
   location: "Karachi, Pakistan · Working remotely worldwide",
-  email: "ramaishar.24@gmail.com",
+  email: "suleimanrehman55@gmail.com",
+  /** Shown as written; `phoneHref` is the dialable international form. */
+  phone: "+92 318 1177398",
+  phoneHref: "tel:+923181177398",
   /** "Book a demo" buttons open this scheduling page. */
   demoUrl: "https://calendly.com/ramaishar-24/30min",
   logo: "/brand/archflow-logo.png",
