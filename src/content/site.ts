@@ -199,6 +199,13 @@ export const products: Product[] = [
     media: [
       {
         type: "image",
+        src: "/images/affiliate-crm-pipeline-cover.jpg",
+        width: 1672,
+        height: 941,
+        alt: "Affiliate CRM Pipeline cover: a funnel moves people from leads to contacts, affiliates, active and partners, feeding a CRM dashboard. Attract, track, nurture, convert",
+      },
+      {
+        type: "image",
         src: "/images/affiliate-crm-kpi-map.png",
         width: 1050,
         height: 515,
@@ -214,6 +221,13 @@ export const products: Product[] = [
     tags: ["FastAPI", "Gemini", "Discord API", "Google Calendar"],
     accent: "lime",
     media: [
+      {
+        type: "image",
+        src: "/images/discord-meeting-scheduler-cover.jpg",
+        width: 1672,
+        height: 941,
+        alt: "Discord Meeting Scheduler cover: a robot turns a /schedule command into a calendar booking and a 'Meeting Scheduled' confirmation. Natural language scheduling, instant notifications, Google Meet integration",
+      },
       {
         type: "image",
         src: "/images/discord-meeting-scheduler.jpg",
