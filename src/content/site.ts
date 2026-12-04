@@ -182,9 +182,9 @@ export const products: Product[] = [
     media: [
       {
         type: "image",
-        src: "/images/ai-applicant-tracking-system-cover.jpg",
+        src: "/images/ai-applicant-tracking-system-card.jpg",
         width: 1672,
-        height: 941,
+        height: 1115,
         alt: "AI Applicant Tracking System cover: a robot screens candidates, marking them shortlisted, under review or rejected",
       },
     ],
@@ -199,9 +199,9 @@ export const products: Product[] = [
     media: [
       {
         type: "image",
-        src: "/images/affiliate-crm-pipeline-cover.jpg",
+        src: "/images/affiliate-crm-pipeline-card.jpg",
         width: 1672,
-        height: 941,
+        height: 1115,
         alt: "Affiliate CRM Pipeline cover: a funnel moves people from leads to contacts, affiliates, active and partners, feeding a CRM dashboard. Attract, track, nurture, convert",
       },
       {
@@ -223,9 +223,9 @@ export const products: Product[] = [
     media: [
       {
         type: "image",
-        src: "/images/discord-meeting-scheduler-cover.jpg",
+        src: "/images/discord-meeting-scheduler-card.jpg",
         width: 1672,
-        height: 941,
+        height: 1115,
         alt: "Discord Meeting Scheduler cover: a robot turns a /schedule command into a calendar booking and a 'Meeting Scheduled' confirmation. Natural language scheduling, instant notifications, Google Meet integration",
       },
       {
